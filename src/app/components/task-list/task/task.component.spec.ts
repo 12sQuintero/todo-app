@@ -14,6 +14,7 @@ describe('TaskComponent', () => {
 
     fixture = TestBed.createComponent(TaskComponent);
     component = fixture.componentInstance;
+    fixture.componentRef.setInput('task', { _id: 1, title: 'Test task', description: 'Test description', done: false });
     fixture.detectChanges();
   });
 
