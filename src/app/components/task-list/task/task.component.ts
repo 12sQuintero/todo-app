@@ -1,13 +1,11 @@
 import { Component, Input, inject } from '@angular/core';
 import { ITask } from '../../../interfaces/task-interface';
-import { NgClass } from '@angular/common';
 import { ToastService } from '../../../services/toast.service';
 import { TaskService } from '../../../services/task.service';
 
 @Component({
   selector: 'app-task',
   standalone: true,
-  imports: [NgClass],
   templateUrl: './task.component.html',
   styleUrl: './task.component.scss',
 })

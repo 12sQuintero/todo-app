@@ -1,13 +1,13 @@
-import { Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 
-import { NgTemplateOutlet } from '@angular/common';
 import { NgbToastModule } from '@ng-bootstrap/ng-bootstrap';
 import { ToastService } from '../../services/toast.service';
 
 @Component({
   selector: 'app-toasts',
   standalone: true,
-  imports: [NgbToastModule, NgTemplateOutlet],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [NgbToastModule],
   template: `
 		@for (toast of toastService.toasts; track toast) {
 			<ngb-toast
